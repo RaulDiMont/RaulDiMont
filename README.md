@@ -6,9 +6,8 @@ I've been working in XR since 2020, mostly on real-time 3D and immersive video: 
 shared anchors, mixed reality interaction with real-world geometry, multiplayer with PUN,
 and 180°/360° live streaming up to 8K on mobile and standalone headsets.
  
-On the side, I like picking apart the less-visible parts of the simulation stack, the bits
-game engines usually paper over. Lately that's been IEEE HLA 1516e, distributed federations,
-and flight dynamics.
+Lately I've been working on a couple of side projects around IEEE HLA 1516e, distributed 
+federations, and flight dynamics.
  
 ---
  
